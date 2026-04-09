@@ -1,0 +1,155 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-display: "Poppins";
+    --font-body: "Poppins";
+    --font-mono: "JetBrains Mono";
+    --radius: 0.75rem;
+
+    --background: 0.97 0.01 142;
+    --foreground: 0.15 0.04 142;
+    --card: 1.0 0 0;
+    --card-foreground: 0.12 0.04 142;
+    --popover: 1.0 0 0;
+    --popover-foreground: 0.12 0.04 142;
+
+    --primary: 0.42 0.18 142;
+    --primary-foreground: 0.98 0.01 0;
+
+    --secondary: 0.68 0.14 142;
+    --secondary-foreground: 0.12 0.04 142;
+
+    --muted: 0.93 0.03 142;
+    --muted-foreground: 0.46 0.06 142;
+
+    --accent: 0.68 0.18 55;
+    --accent-foreground: 0.12 0.04 0;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.98 0 0;
+
+    --border: 0.88 0.04 142;
+    --input: 0.93 0.03 142;
+    --ring: 0.42 0.18 142;
+
+    --chart-1: 0.42 0.18 142;
+    --chart-2: 0.68 0.14 142;
+    --chart-3: 0.68 0.18 55;
+    --chart-4: 0.28 0.14 142;
+    --chart-5: 0.46 0.06 142;
+
+    --sidebar: 0.28 0.14 142;
+    --sidebar-foreground: 0.98 0.01 0;
+    --sidebar-primary: 0.68 0.14 142;
+    --sidebar-primary-foreground: 0.12 0.04 142;
+    --sidebar-accent: 0.68 0.18 55;
+    --sidebar-accent-foreground: 0.12 0.04 0;
+    --sidebar-border: 0.42 0.18 142;
+    --sidebar-ring: 0.68 0.18 55;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: "Poppins", sans-serif;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: "Poppins", sans-serif;
+  }
+
+  .font-body {
+    font-family: "Poppins", sans-serif;
+  }
+
+  .transition-smooth {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .transition-smooth {
+      transition: none;
+    }
+  }
+
+  .shadow-card {
+    box-shadow: 0 4px 12px rgba(46, 125, 50, 0.1);
+  }
+
+  .shadow-elevated {
+    box-shadow: 0 8px 24px rgba(46, 125, 50, 0.15);
+  }
+
+  .gradient-header {
+    background: linear-gradient(90deg, #2e7d32 0%, #66bb6a 100%);
+  }
+
+  .gradient-hero {
+    background: linear-gradient(135deg, #1b5e20 0%, #2e7d32 50%, #388e3c 100%);
+  }
+
+  .bg-nav {
+    background: #1b5e20;
+  }
+
+  .bg-footer-green {
+    background: #2e7d32;
+  }
+
+  .btn-orange {
+    background: #ff9800;
+    color: white;
+    font-weight: 600;
+    border-radius: 9999px;
+    padding: 0.75rem 1.75rem;
+    display: inline-block;
+    transition: all 0.2s ease;
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+  }
+
+  .btn-orange:hover {
+    background: #f57c00;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(255, 152, 0, 0.4);
+  }
+
+  .btn-orange:focus-visible {
+    outline: 2px solid #ff9800;
+    outline-offset: 2px;
+  }
+
+  .btn-call {
+    background: #2196f3;
+    color: white;
+    font-weight: 600;
+    border-radius: 9999px;
+    padding: 0.6rem 1.2rem;
+    text-decoration: none;
+    font-size: 0.875rem;
+    transition: all 0.2s ease;
+    font-family: "Poppins", sans-serif;
+  }
+
+  .btn-call:hover {
+    background: #1976d2;
+    transform: translateY(-1px);
+  }
+
+  .btn-call:focus-visible {
+    outline: 2px solid #2196f3;
+    outline-offset: 2px;
+  }
+}

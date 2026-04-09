@@ -1,0 +1,20 @@
+{
+  "overview": "Professional school website for Evergreen Academy Junior High School featuring hero section, about, facilities, gallery, and contact sections with fixed WhatsApp and call action buttons.",
+  "features": [
+    "Hero section with background image and school tagline",
+    "Facilities cards with Smart Classes, Experienced Teachers, Playground and more",
+    "School gallery with photos",
+    "Contact section with address and phone numbers",
+    "Fixed WhatsApp and Call Now buttons",
+    "Responsive green-themed design with Poppins font"
+  ],
+  "category": "education",
+  "tags": [
+    "school",
+    "education",
+    "landing-page",
+    "junior-high",
+    "website"
+  ],
+  "last_updated": "2026-04-09T07:55:21.792Z"
+}
